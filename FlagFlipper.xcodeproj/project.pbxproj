@@ -386,6 +386,7 @@
 				CODE_SIGNING_REQUIRED = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = "flagflipper.entitlements";
 				DEVELOPMENT_TEAM = WG3CFYXU73;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
